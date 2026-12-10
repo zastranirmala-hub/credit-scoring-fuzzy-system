@@ -1,7 +1,0 @@
-basis_aturan,sel_sama,persen_sama,kappa,kappa_berbobot_linear,lebih_tinggi_dari_pakar,lebih_rendah_dari_pakar,selisih_maks_tingkat
-gen01,26,72.2,0.574,0.665,3,7,1
-gen02,26,72.2,0.574,0.665,3,7,1
-gen03,24,66.7,0.499,0.599,3,9,1
-gen04,25,69.4,0.536,0.632,3,8,1
-gen05,25,69.4,0.536,0.632,3,8,1
-consensus_median,25,69.4,0.536,0.632,3,8,1
