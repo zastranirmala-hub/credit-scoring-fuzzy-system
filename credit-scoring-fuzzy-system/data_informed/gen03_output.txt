@@ -1,0 +1,37 @@
+ID | duration | credit_amount | checking_status | credit_risk | Rationale (max 15 words)
+R01 | Short | Small | A | Medium | Short, small loan offsets negative checking balance; empirical default near average.
+R02 | Short | Small | B | Medium | Low balance raises risk despite short, small loan; moderate default observed.
+R03 | Short | Small | C | Low | Healthy account with short, small loan generally supports timely repayment.
+R04 | Short | Small | D | Low | Short, small loan with no checking account shows very low default.
+R05 | Short | Medium | A | Medium | Negative balance creates moderate risk despite short term and small sample.
+R06 | Short | Medium | B | Medium | Thin checking buffer creates moderate risk, partly offset by short duration.
+R07 | Short | Medium | C | Low | Short term and healthy balance keep default likelihood low.
+R08 | Short | Medium | D | Low | Short term and no checking account show minimal empirical default risk.
+R09 | Short | Large | A | Medium | Negative balance and large amount raise risk; short duration moderates default.
+R10 | Short | Large | B | Medium | Low balance and large loan create moderate risk; short term helps.
+R11 | Short | Large | C | Medium | Large loan adds risk despite healthy account; tiny sample warrants caution.
+R12 | Short | Large | D | Low | Short term and no checking account keep default low despite size.
+R13 | Medium | Small | A | High | Negative balance with medium duration drives high default despite small size.
+R14 | Medium | Small | B | Medium | Low balance and medium term raise risk; small loan limits exposure.
+R15 | Medium | Small | C | Medium | Healthy account offsets medium term; no sample data requires cautious judgment.
+R16 | Medium | Small | D | Low | Small loan and no checking account keep empirical default rate low.
+R17 | Medium | Medium | A | High | Overdrawn account combined with medium duration and size signals high default.
+R18 | Medium | Medium | B | Medium | Thin balance and medium exposure create moderate risk requiring extra consideration.
+R19 | Medium | Medium | C | Medium | Medium duration balances healthy account; small sample suggests moderate risk.
+R20 | Medium | Medium | D | Low | No checking account strongly supports repayment across small and medium loans.
+R21 | Medium | Large | A | High | Negative balance, medium duration, and large loan combine into high risk.
+R22 | Medium | Large | B | Medium | Low empirical default tempers risk from low balance and large amount.
+R23 | Medium | Large | C | Medium | Large amount and medium term offset healthy account; no sample data.
+R24 | Medium | Large | D | Medium | Large loan and medium term elevate risk despite no checking account.
+R25 | Long | Small | A | High | Negative balance and long duration produce very high empirical default rates.
+R26 | Long | Small | B | Medium | Long term and low balance raise risk despite tiny zero-default sample.
+R27 | Long | Small | C | Medium | Long duration raises risk, partly mitigated by healthy account and small size.
+R28 | Long | Small | D | Low | Small amount and no checking account keep default very low.
+R29 | Long | Medium | A | High | Long duration, medium amount, and negative balance drive high default risk.
+R30 | Long | Medium | B | High | Long term, medium loan, and thin balance yield high empirical default.
+R31 | Long | Medium | C | Medium | Long term creates moderate risk, moderated by healthy balance or salary.
+R32 | Long | Medium | D | Low | No checking account strongly mitigates long duration; empirical default stays low.
+R33 | Long | Large | A | High | Long term, large amount, and negative balance combine for high default.
+R34 | Long | Large | B | High | Long term, large loan, and low balance produce consistently high default.
+R35 | Long | Large | C | Medium | Long, large loan raises risk, offset by healthy account and low defaults.
+R36 | Long | Large | D | Medium | Long, large loan elevates default risk despite strong no-checking-account profile.

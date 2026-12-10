@@ -1,0 +1,5 @@
+,pooled_auc
+logreg_3var,0.7394
+logreg_terms,0.7323
+tree_3var,0.7138
+logreg_all20,0.7843

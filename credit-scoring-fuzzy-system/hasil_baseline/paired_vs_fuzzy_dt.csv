@@ -1,0 +1,5 @@
+baseline,n_folds,mean_auc_fuzzy_dt_minus_baseline,sd,folds_fuzzy_dt_higher,mean_cost_fuzzy_dt_minus_baseline,folds_fuzzy_dt_cheaper
+logreg_3var,50,-0.0188,0.0271,11,0.0052,28
+logreg_terms,50,-0.0139,0.0321,16,-0.0408,38
+tree_3var,50,0.013,0.0409,30,-0.0224,29
+logreg_all20,50,-0.058,0.0455,8,0.0304,16

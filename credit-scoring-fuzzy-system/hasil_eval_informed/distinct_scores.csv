@@ -1,0 +1,16 @@
+system,distinct_scores_test
+expert,141
+llm_v1_consensus,108
+llm_v1_gen01,109
+llm_v1_gen02,109
+llm_v1_gen03,100
+llm_v1_gen04,108
+llm_v1_gen05,108
+llm_informed_consensus,105
+llm_informed_gen01,103
+llm_informed_gen02,105
+llm_informed_gen03,105
+llm_informed_gen04,105
+llm_informed_gen05,105
+decision_tree,102
+lookup_table,110

@@ -1,0 +1,7 @@
+,auc,auc,accuracy,accuracy,recall_bad,recall_bad,cost_per_case,cost_per_case
+,mean,std,mean,std,mean,std,mean,std
+system,,,,,,,,
+logreg_3var,0.745,0.0503,0.5748,0.0475,0.8767,0.0603,0.5732,0.095
+logreg_all20,0.7842,0.0441,0.6488,0.0463,0.836,0.0835,0.548,0.1181
+logreg_terms,0.7401,0.0534,0.5272,0.0603,0.878,0.0851,0.6192,0.1047
+tree_3var,0.7132,0.054,0.5608,0.0554,0.8653,0.0617,0.6008,0.1001
