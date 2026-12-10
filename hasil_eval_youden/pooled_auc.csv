@@ -1,0 +1,9 @@
+,pooled_auc
+gen01,0.5978
+gen02,0.5978
+gen03,0.5929
+gen04,0.5892
+gen05,0.5892
+consensus,0.5892
+expert,0.5884
+decision_tree,0.7237

@@ -1,0 +1,38 @@
+ID | duration | credit_amount | checking_status | credit_risk | Rationale (max 15 words)
+R01 | Short | Small | A | Medium | Negative balance signals stress, though short term and small size limit exposure.
+R02 | Short | Small | B | Low | Short term and small loan are easily serviced with a positive balance.
+R03 | Short | Small | C | Low | Short term, small amount, and strong account status strongly support timely repayment.
+R04 | Short | Small | D | Medium | Short term and small size help, but no checking account limits verification.
+R05 | Short | Medium | A | Medium | Overdrawn account raises risk, partially offset by a short repayment horizon.
+R06 | Short | Medium | B | Medium | Short duration helps, but a thin balance may strain moderate loan installments.
+R07 | Short | Medium | C | Low | Strong checking profile comfortably supports a moderate loan over a short term.
+R08 | Short | Medium | D | Medium | Short horizon limits exposure, but moderate debt without an account requires caution.
+R09 | Short | Large | A | High | Large loan and negative balance create severe near-term repayment strain.
+R10 | Short | Large | B | Medium | Thin balance faces heavy short-term payments, though non-negative status offers some comfort.
+R11 | Short | Large | C | Medium | Strong account supports repayment, but large short-term installments require extra review.
+R12 | Short | Large | D | High | Large exposure with heavy short-term payments and no checking visibility elevates default risk.
+R13 | Medium | Small | A | Medium | Negative balance signals liquidity stress, tempered by a small, manageable loan size.
+R14 | Medium | Small | B | Low | Small loan over moderate term creates manageable installments for a positive account.
+R15 | Medium | Small | C | Low | Small debt, moderate term, and strong checking profile make default unlikely.
+R16 | Medium | Small | D | Medium | Small loan limits loss severity, but lacking a checking account raises uncertainty.
+R17 | Medium | Medium | A | High | Negative checking balance combined with moderate debt and horizon indicates high default risk.
+R18 | Medium | Medium | B | Medium | Standard loan terms are balanced against a modest checking balance buffer.
+R19 | Medium | Medium | C | Low | Healthy checking balance or steady salary well supports standard moderate loan terms.
+R20 | Medium | Medium | D | Medium | Moderate terms require extra review without checking account visibility into cash flows.
+R21 | Medium | Large | A | High | Large debt, moderate horizon, and negative checking balance strongly indicate likely default.
+R22 | Medium | Large | B | Medium | Large loan strains a thin buffer, though non-negative status partly mitigates risk.
+R23 | Medium | Large | C | Medium | Strong account supports repayment, but large exposure over moderate term needs scrutiny.
+R24 | Medium | Large | D | High | Large exposure over a moderate horizon without checking verification creates high risk.
+R25 | Long | Small | A | High | Extended duration and negative balance indicate persistent financial stress despite small size.
+R26 | Long | Small | B | Medium | Small size helps, but long horizon and thin buffer warrant extra consideration.
+R27 | Long | Small | C | Low | Small debt and strong account profile easily absorb extended repayment horizon uncertainty.
+R28 | Long | Small | D | Medium | Small loan limits exposure, but long duration and no account increase risk.
+R29 | Long | Medium | A | High | Long horizon, moderate debt, and negative balance combine into high default likelihood.
+R30 | Long | Medium | B | Medium | Long duration and thin balance elevate risk, partly tempered by moderate size.
+R31 | Long | Medium | C | Medium | Strong account supports repayment, though extended duration on moderate debt requires caution.
+R32 | Long | Medium | D | High | Extended duration, moderate debt, and no checking account compound default risk.
+R33 | Long | Large | A | High | Long duration, large loan, and negative balance represent maximum compounding default risk.
+R34 | Long | Large | B | High | Long horizon and large debt overwhelm a thin checking balance buffer.
+R35 | Long | Large | C | Medium | Long term and large exposure raise risk, partially mitigated by strong account.
+R36 | Long | Large | D | High | Long duration, large amount, and no checking account make default very likely.
+

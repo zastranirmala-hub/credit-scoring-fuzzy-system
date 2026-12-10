@@ -1,0 +1,37 @@
+ID | duration | credit_amount | checking_status | credit_risk | Rationale (max 15 words)
+R01 | Short | Small | A | Medium | Negative balance raises risk, but short term and small size keep defaults moderate.
+R02 | Short | Small | B | Medium | Low balance drives moderately elevated defaults despite short duration and small amount.
+R03 | Short | Small | C | Medium | Short small loan with healthy account still shows near-average default risk.
+R04 | Short | Small | D | Low | Short term, small loan, and status D show very low historical default.
+R05 | Short | Medium | A | Medium | Negative balance creates repayment risk, mitigated by short duration and moderate size.
+R06 | Short | Medium | B | Medium | Low balance yields moderate default risk, tempered by short loan duration.
+R07 | Short | Medium | C | Medium | Healthy account and short term keep risk moderate; small cell aligns near average.
+R08 | Short | Medium | D | Low | Status D with short duration and medium size exhibits very low default.
+R09 | Short | Large | A | Medium | Negative balance and large loan are offset by short duration to moderate risk.
+R10 | Short | Large | B | Medium | Low balance and large amount raise exposure, partially offset by short term.
+R11 | Short | Large | C | Medium | Large loan adds exposure despite healthy account and short term; tiny sample.
+R12 | Short | Large | D | Low | Status D and short duration maintain low default risk despite large amount.
+R13 | Medium | Small | A | High | Negative balance combined with medium duration produces consistently high default rates.
+R14 | Medium | Small | B | Medium | Low balance and medium term raise risk, tempered by small loan size.
+R15 | Medium | Small | C | Medium | No sample cases; healthy account and small size offset medium duration risk.
+R16 | Medium | Small | D | Low | Status D and small loan keep default risk low over medium duration.
+R17 | Medium | Medium | A | High | Negative balance with medium duration and amount yields high default likelihood.
+R18 | Medium | Medium | B | Medium | Low balance with medium term and size indicates moderately elevated default risk.
+R19 | Medium | Medium | C | Medium | Healthy account tempers medium duration and size; small sample warrants moderate rating.
+R20 | Medium | Medium | D | Low | Status D strongly supports repayment across medium duration and medium loan size.
+R21 | Medium | Large | A | High | Negative balance, large amount, and medium term combine into high default risk.
+R22 | Medium | Large | B | Medium | Low balance and large exposure indicate moderate risk despite noisy low cell rate.
+R23 | Medium | Large | C | Medium | No sample cases; healthy account moderates risk from medium term and large loan.
+R24 | Medium | Large | D | Medium | Large loan over medium duration elevates status D risk to moderate level.
+R25 | Long | Small | A | High | Negative balance and long duration drive very high historical default rates.
+R26 | Long | Small | B | Medium | Low balance and long term create moderate risk; small loan and tiny sample.
+R27 | Long | Small | C | Medium | Long duration raises risk, balanced by healthy account and small loan size.
+R28 | Long | Small | D | Low | Status D and small amount maintain very low defaults despite long duration.
+R29 | Long | Medium | A | High | Negative balance, long duration, and medium size produce high default likelihood.
+R30 | Long | Medium | B | High | Low balance combined with long duration and medium loan drives high defaults.
+R31 | Long | Medium | C | Medium | Healthy account cushions long duration and medium size to moderate default risk.
+R32 | Long | Medium | D | Low | Status D strongly mitigates long duration and medium amount with low defaults.
+R33 | Long | Large | A | High | Negative balance, long duration, and large loan combine for very high risk.
+R34 | Long | Large | B | High | Low balance with long duration and large loan shows high default rate.
+R35 | Long | Large | C | Medium | Long large loan adds exposure, moderated by healthy account and low cell defaults.
+R36 | Long | Large | D | Medium | Long duration and large loan elevate status D defaults to moderate risk.

@@ -1,0 +1,35 @@
+=== BERKAS DAN VALIDASI ===
+Prompt prompt_v1.txt: SHA-256 f4459773a59a259ade2af3fd3a9a03f13c76db570b1691d460762a7af0c92163
+gen01_output.txt: valid | baris=36 | rationale terpanjang=14 kata
+gen02_output.txt: valid | baris=36 | rationale terpanjang=12 kata
+gen03_output.txt: valid | baris=36 | rationale terpanjang=13 kata
+gen04_output.txt: valid | baris=36 | rationale terpanjang=13 kata
+gen05_output.txt: valid | baris=36 | rationale terpanjang=13 kata
+expert_rules.csv: valid (36 aturan)
+
+=== SEBARAN KELUARAN (Low / Medium / High) dari 36 aturan ===
+gen01                7 /  16 /  13
+gen02                7 /  16 /  13
+gen03                7 /  18 /  11
+gen04                7 /  17 /  12
+gen05                7 /  17 /  12
+consensus_median     7 /  17 /  12
+expert               8 /  10 /  18
+
+=== KESEPAKATAN ANTAR GENERASI (n generasi = 5) ===
+Rata-rata kesepakatan berpasangan: 35.00 dari 36 sel (97.2%), SD 0.67, rentang 34-36
+Fleiss' kappa (5 generasi): 0.956
+Jumlah basis aturan berbeda: 3
+Sel yang berbeda antar generasi: 2 dari 36 (lihat cell_variation.csv)
+    R22 (Medium, Large, B): gen01=High, gen02=High, gen03=Medium, gen04=High, gen05=High
+    R30 (Long, Medium, B): gen01=High, gen02=High, gen03=Medium, gen04=Medium, gen05=Medium
+
+=== KESEPAKATAN DENGAN ATURAN PAKAR ===
+gen01              sama=26/36 (72.2%)  kappa=0.574  kappa berbobot=0.665  lebih tinggi dari pakar=3  lebih rendah=7  selisih maks=1 tingkat
+gen02              sama=26/36 (72.2%)  kappa=0.574  kappa berbobot=0.665  lebih tinggi dari pakar=3  lebih rendah=7  selisih maks=1 tingkat
+gen03              sama=24/36 (66.7%)  kappa=0.499  kappa berbobot=0.599  lebih tinggi dari pakar=3  lebih rendah=9  selisih maks=1 tingkat
+gen04              sama=25/36 (69.4%)  kappa=0.536  kappa berbobot=0.632  lebih tinggi dari pakar=3  lebih rendah=8  selisih maks=1 tingkat
+gen05              sama=25/36 (69.4%)  kappa=0.536  kappa berbobot=0.632  lebih tinggi dari pakar=3  lebih rendah=8  selisih maks=1 tingkat
+consensus_median   sama=25/36 (69.4%)  kappa=0.536  kappa berbobot=0.632  lebih tinggi dari pakar=3  lebih rendah=8  selisih maks=1 tingkat
+Rata-rata antar generasi: sama 70.0% (SD 2.3), kappa berbobot 0.639 (SD 0.028)
+Sel konsensus yang berbeda dari pakar: 11 (lihat consensus_vs_expert_cells.csv)

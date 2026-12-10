@@ -1,0 +1,37 @@
+ID | duration | credit_amount | checking_status | credit_risk | Rationale (max 15 words)
+R01 | Short | Small | A | Medium | Negative balance raises risk, but short term and small size moderate it.
+R02 | Short | Small | B | Medium | Low balance drives moderate defaults despite short term and small loan size.
+R03 | Short | Small | C | Low | Healthy balance, short term, and small loan generally support reliable repayment.
+R04 | Short | Small | D | Low | Short term, small loan, and status D show very low default risk.
+R05 | Short | Medium | A | Medium | Negative balance warrants caution despite short duration and lower sample default rate.
+R06 | Short | Medium | B | Medium | Low checking balance creates moderate risk, partially mitigated by short loan duration.
+R07 | Short | Medium | C | Low | Healthy balance and short duration support repayment with low observed default rate.
+R08 | Short | Medium | D | Low | Status D and short duration yield very low default risk on medium loans.
+R09 | Short | Large | A | Medium | Negative balance and large loan raise risk, offset by short repayment horizon.
+R10 | Short | Large | B | Medium | Low balance and large amount raise risk, tempered by short duration.
+R11 | Short | Large | C | Medium | Large loan size requires caution despite healthy balance and tiny low-default sample.
+R12 | Short | Large | D | Low | Short term and status D keep default risk low despite large amount.
+R13 | Medium | Small | A | High | Negative balance with medium duration drives high default rates despite small size.
+R14 | Medium | Small | B | Medium | Low balance and medium term raise risk, moderated by small loan exposure.
+R15 | Medium | Small | C | Medium | No sample data; healthy balance and small size balance medium duration risk.
+R16 | Medium | Small | D | Low | Status D and small loan size keep risk low over medium duration.
+R17 | Medium | Medium | A | High | Negative balance combined with medium duration and amount produces high default risk.
+R18 | Medium | Medium | B | Medium | Low checking balance with medium duration and amount creates elevated moderate risk.
+R19 | Medium | Medium | C | Medium | Healthy balance moderates medium duration and amount despite small noisy sample.
+R20 | Medium | Medium | D | Low | Status D strongly supports repayment despite moderate sample rate on medium terms.
+R21 | Medium | Large | A | High | Negative balance, medium duration, and large amount combine to create high risk.
+R22 | Medium | Large | B | Medium | Low balance and large loan indicate moderate risk; low sample rate unreliable.
+R23 | Medium | Large | C | Medium | No sample data; healthy balance offsets elevated risk from large medium-term loan.
+R24 | Medium | Large | D | Medium | Large loan over medium duration elevates risk despite favorable checking status D.
+R25 | Long | Small | A | High | Negative balance and long duration drive very high defaults despite small amount.
+R26 | Long | Small | B | Medium | Long duration and low balance indicate moderate risk; tiny zero-default sample unreliable.
+R27 | Long | Small | C | Medium | Long duration raises risk, balanced by healthy checking status and small loan.
+R28 | Long | Small | D | Low | Status D and small loan size maintain very low risk over long terms.
+R29 | Long | Medium | A | High | Negative balance and long duration create very high observed default risk.
+R30 | Long | Medium | B | High | Long duration, low balance, and medium loan produce consistently high default rates.
+R31 | Long | Medium | C | Medium | Healthy checking balance moderates elevated risk from long duration and medium amount.
+R32 | Long | Medium | D | Low | Status D keeps default risk very low despite long duration on medium loans.
+R33 | Long | Large | A | High | Long duration, large amount, and negative balance combine for very high risk.
+R34 | Long | Large | B | High | Long duration, large amount, and low balance drive high observed default rates.
+R35 | Long | Large | C | Medium | Long duration and large amount raise risk, moderated by healthy checking balance.
+R36 | Long | Large | D | Medium | Long duration and large amount raise risk to moderate despite favorable status D.

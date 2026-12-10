@@ -1,0 +1,37 @@
+ID | duration | credit_amount | checking_status | credit_risk | Rationale (max 15 words)
+R01 | Short | Small | A | Medium | Short term and small loan offset negative balance; default rate is near average.
+R02 | Short | Small | B | Medium | Low balance raises risk, though short term and small loan keep it moderate.
+R03 | Short | Small | C | Low | Short term, small loan, and healthy balance C support low overall risk.
+R04 | Short | Small | D | Low | Short term, small loan, and low-risk status D yield very low default rate.
+R05 | Short | Medium | A | Medium | Short term mitigates negative balance A; low sample rate likely reflects small sample.
+R06 | Short | Medium | B | Medium | Short term offsets low balance B and medium amount, yielding moderate default risk.
+R07 | Short | Medium | C | Low | Short term and healthy balance C keep default risk low for medium loans.
+R08 | Short | Medium | D | Low | Short term, medium loan, and protective status D produce minimal observed defaults.
+R09 | Short | Large | A | Medium | Negative balance and large loan raise risk, but short duration keeps risk moderate.
+R10 | Short | Large | B | Medium | Low balance and large loan elevate risk; short duration moderates small-sample spike.
+R11 | Short | Large | C | Medium | Large loan adds exposure despite short term and healthy balance; tiny sample.
+R12 | Short | Large | D | Low | Short duration and strongly protective status D keep large-loan default risk low.
+R13 | Medium | Small | A | High | Negative balance and medium duration drive high default risk, confirmed by sample.
+R14 | Medium | Small | B | Medium | Medium duration and low balance B raise risk; small loan keeps it moderate.
+R15 | Medium | Small | C | Medium | No sample data; medium duration and balance C suggest moderate overall risk.
+R16 | Medium | Small | D | Low | Protective status D and small loan keep risk low over medium duration.
+R17 | Medium | Medium | A | High | Negative balance and medium term drive high risk, matching 50% observed defaults.
+R18 | Medium | Medium | B | Medium | Low balance B with medium term and amount indicate moderate repayment risk.
+R19 | Medium | Medium | C | Medium | Medium term and healthy balance C suggest moderate risk; small sample is noisy.
+R20 | Medium | Medium | D | Low | Protective status D supports low risk; elevated cell rate reflects small sample.
+R21 | Medium | Large | A | High | Negative balance, medium duration, and large loan combine for high credit risk.
+R22 | Medium | Large | B | Medium | Low balance and large loan imply moderate risk despite low small-sample rate.
+R23 | Medium | Large | C | Medium | No sample data; healthy balance C offsets medium duration and large loan.
+R24 | Medium | Large | D | Medium | Medium duration and large loan elevate risk despite protective status D.
+R25 | Long | Small | A | High | Negative balance and long duration produce very high observed default rates.
+R26 | Long | Small | B | Medium | Long term and low balance imply moderate risk; small loan limits exposure.
+R27 | Long | Small | C | Medium | Long duration raises risk, but small loan and balance C keep it moderate.
+R28 | Long | Small | D | Low | Small loan and protective status D maintain very low risk despite long term.
+R29 | Long | Medium | A | High | Negative balance, long duration, and medium amount combine for high default risk.
+R30 | Long | Medium | B | High | Long duration, medium loan, and low balance B produce high observed defaults.
+R31 | Long | Medium | C | Medium | Long term raises risk, offset by healthy balance C; tiny sample confirms moderate.
+R32 | Long | Medium | D | Low | Protective status D keeps default risk very low even over long duration.
+R33 | Long | Large | A | High | Negative balance, long duration, and large loan produce severe observed default risk.
+R34 | Long | Large | B | High | Long duration, large loan, and low balance B yield high observed defaults.
+R35 | Long | Large | C | Medium | Long duration and large loan raise risk, moderated by healthy balance C.
+R36 | Long | Large | D | Medium | Long duration and large loan raise risk, partially offset by protective status D.

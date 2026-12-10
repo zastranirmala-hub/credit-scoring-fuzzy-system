@@ -1,0 +1,52 @@
+ROLE
+You are a retail credit-risk analyst. Design the rule base of a Mamdani
+fuzzy inference system that assesses the credit risk of individual loan
+applicants at a bank.
+
+CONSTRAINTS
+- Use only general credit-risk domain knowledge and the definitions below.
+- Do not use web search, external files, or statistics you may recall
+  about any specific public dataset.
+- Use only the variables and terms listed below. Do not invent new ones.
+- Do not ask clarifying questions. Produce the output directly.
+- The figures are historical values in Deutsche Mark (DM); judge by
+  general credit-risk logic.
+
+INPUT VARIABLES AND TERMS
+1. duration (loan duration, months):
+   Short  = up to about 12 months
+   Medium = about 18 months (range 12-24)
+   Long   = about 24 months and above
+2. credit_amount (loan size, DM):
+   Small  = up to about 1,365 DM
+   Medium = about 2,320 DM (range 1,365-3,972)
+   Large  = about 3,972 DM and above
+3. checking_status (applicant's checking account):
+   A = balance below 0 DM (negative)
+   B = balance 0 to below 200 DM
+   C = balance of at least 200 DM, or salary/assignment of at least 1 year
+   D = no checking account
+
+OUTPUT VARIABLE
+credit_risk: Low, Medium, High
+   Low    = default is unlikely; duration, amount and account status
+            generally support repayment.
+   Medium = default is moderately likely; some factors support repayment
+            and some raise risk, so extra consideration is needed.
+   High   = default is very likely; several risk factors occur together,
+            e.g. long duration, large amount, and negative or no account.
+
+TASK
+Write a complete rule base of exactly 36 rules: one rule for every
+combination of duration (3) x credit_amount (3) x checking_status (4).
+Assign a credit_risk term to each combination.
+
+OUTPUT FORMAT
+Return exactly one table in a code block, with no text before or after it,
+with this header and exactly 36 lines:
+
+ID | duration | credit_amount | checking_status | credit_risk | Rationale (max 15 words)
+
+Use the terms exactly as spelled above. Example line format (illustrative
+only, not a suggestion):
+R01 | Long | Large | A | High | Several risk factors occur together.

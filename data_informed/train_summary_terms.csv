@@ -1,0 +1,11 @@
+variable,term,n,bad_rate_pct
+duration,Short,309,20.7
+duration,Medium,99,36.4
+duration,Long,292,37.7
+credit_amount,Small,268,27.2
+credit_amount,Medium,186,27.4
+credit_amount,Large,246,35.0
+checking_status,A,192,47.9
+checking_status,B,188,39.4
+checking_status,C,44,27.3
+checking_status,D,276,11.6
