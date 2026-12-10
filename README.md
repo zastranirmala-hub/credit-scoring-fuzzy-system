@@ -77,4 +77,4 @@ Hofmann, H. (1994). *Statlog (German Credit Data)* [Dataset]. UCI Machine Learni
 
 ## Licence
 
-No licence has been assigned to the code yet.
+Code: MIT License (see [LICENSE](LICENSE)). Data: CC BY 4.0 (UCI), included unchanged.
